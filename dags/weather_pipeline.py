@@ -60,8 +60,6 @@ def write_to_iceberg(**context):
 
     execution_date = context["ds"]
 
-    print(os.environ)
-
     write_date_to_iceberg(
         bucket=os.getenv("S3_BUCKET"),
         date=execution_date
